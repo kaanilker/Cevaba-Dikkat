@@ -1,0 +1,7 @@
+# CPU-only PyTorch keeps the local prototype lightweight on machines without an NVIDIA GPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+torch==2.13.0+cpu
+transformers>=4.45.0
+numpy>=1.26.0

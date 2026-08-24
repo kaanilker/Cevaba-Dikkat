@@ -1,0 +1,19 @@
+# Ortam değişkenleri / gizli bilgiler
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
