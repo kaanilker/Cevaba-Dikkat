@@ -1,6 +1,7 @@
 # Cevaba Dikkat
 
 **Explainable ranking of open-ended Turkish science answers**
+Personal project · Experimental prototype
 
 Cevaba Dikkat is a local web app that scores open-ended student answers in Turkish against a teacher's correct answer. It
 shows how each score was reached, so the teacher can check it. It supports the teacher's judgment and does not replace it.
